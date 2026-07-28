@@ -1,0 +1,16 @@
+{
+  "name": "ecommarcebackend",
+  "version": "1.0.0",
+  "description": "ecommerce backend project",
+  "license": "ISC",
+  "author": "krunali",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "react-router-dom": "^7.18.1"
+  }
+}
